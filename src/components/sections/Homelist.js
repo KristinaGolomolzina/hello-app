@@ -16,7 +16,7 @@ function HomePage() {
                 <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
                     <div style={{ flex: '1', minWidth: '200px' }}>
                         <h3>Цель</h3>
-                        <p>оздавать динамические интерактивные элементы на сайте</p>
+                        <p>Создавать динамические интерактивные элементы на сайте</p>
                     </div>
                     <div style={{ flex: '1', minWidth: '200px' }}>
                         <h3>Принцип работы</h3>

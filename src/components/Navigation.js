@@ -4,18 +4,7 @@ function Navigation({ currentPage, setCurrentPage }) {
   return (
     // nav используется для навигации
     <nav className="navigation">
-      <h2>Мое приложение</h2>
-      {/* <div>
-        <button>Главная</button>
-        <button>О нас</button>
-        <button>Контакты</button>
-      </div> */}
-
-      {/* <div className="menu">
-        <a href="#home" className="nav-link">Главная</a>
-        <a href="#about" className="nav-link">О нас</a>
-        <a href="#contact" className="nav-link">Контакты</a>
-      </div> */}
+      <h2>Моё приложение</h2>
 
       <div className="menu">
         <button
@@ -24,6 +13,7 @@ function Navigation({ currentPage, setCurrentPage }) {
           // При клике переключаем на страницу 'home'
           onClick={() => setCurrentPage('home')}
         >
+          
           Главная
         </button>
         <button
